@@ -1,0 +1,8 @@
+name = "launcherfiles2"
+main = "index.js"
+compatibility_date = "2026-02-08"
+
+[[r2_buckets]]
+binding = "FILES_BUCKET"
+bucket_name = "myfiles2"
+preview_bucket_name = "myfiles2"
